@@ -30,14 +30,14 @@
   },
   {
    "section": "lectures",
-   "subject": "فيزياء أراضي",
+   "subject": "فيزياء الأراضي",
    "title": "ملخص محاضرات فيزياء أراضي",
    "pdf_url": "https://raw.githubusercontent.com/mad881602-commits/study-notes-mau/main/summaries/lectures-geophys.pdf",
    "size": 1617081
   },
   {
    "section": "sections",
-   "subject": "فيزياء أراضي",
+   "subject": "فيزياء الأراضي",
    "title": "ملخص سكاشن فيزياء أراضي",
    "pdf_url": "https://raw.githubusercontent.com/mad881602-commits/study-notes-mau/main/summaries/sections-geophys.pdf",
    "size": 242156
@@ -62,6 +62,13 @@
    "title": "ملخص محاضرات حيوان",
    "pdf_url": "https://raw.githubusercontent.com/mad881602-commits/study-notes-mau/main/summaries/lectures-zoo.pdf",
    "size": 290926
+  },
+  {
+   "section": "sections",
+   "subject": "حيوان",
+   "title": "ملخص عملي علم الحيوان",
+   "pdf_url": "https://raw.githubusercontent.com/mad881602-commits/study-notes-mau/main/summaries/sections-zoo.pdf",
+   "size": 175051
   }
  ]
 }
