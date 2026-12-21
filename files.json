@@ -244,6 +244,43 @@
      ]
     },
     {
+     "id": "orgchem",
+     "title": "كيمياء عضوية",
+     "emoji": "🧪",
+     "files": [
+      {
+       "title": "المحاضرة الأولى",
+       "file": "lectures-orgchem-1.pdf",
+       "size": 1057233
+      },
+      {
+       "title": "المحاضرة الثانية",
+       "file": "lectures-orgchem-2.pdf",
+       "size": 2004074
+      },
+      {
+       "title": "المحاضرة الثالثة",
+       "file": "lectures-orgchem-3.pdf",
+       "size": 784410
+      },
+      {
+       "title": "المحاضرة الرابعة",
+       "file": "lectures-orgchem-4.pdf",
+       "size": 882075
+      },
+      {
+       "title": "المحاضرة الخامسة",
+       "file": "lectures-orgchem-5.pdf",
+       "size": 789909
+      },
+      {
+       "title": "المحاضرة السادسة",
+       "file": "lectures-orgchem-6.pdf",
+       "size": 754374
+      }
+     ]
+    },
+    {
      "id": "econ",
      "title": "اقتصاد زراعي",
      "emoji": "💰",
